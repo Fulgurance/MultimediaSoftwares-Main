@@ -40,25 +40,22 @@ OPTIONS
 
     name: Glib
     description: Enable glib support
-    active: false
     dependencies:
         @BaseLibraries-Main:Glib>=2.76.4
     kernelDependencies:
 
     name: Speex
     description: Enable speex support
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Speex>=1.2.1
     kernelDependencies:
 
     name: Xorg-Libraries
     description: Enable xorg-libraries support
-    active: false
     dependencies:
         @XorgBase-Main:Xorg-Libraries>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

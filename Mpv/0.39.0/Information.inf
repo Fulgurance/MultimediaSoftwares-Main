@@ -22,28 +22,24 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.1
     kernelDependencies:
 
     name: Libva
     description: Enable libva support
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Libva>=2.22.0
     kernelDependencies:
 
     name: Libvdpau
     description: Enable libvdpau support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libvdpau>=1.5.0
     kernelDependencies:
 
     name: Lua
     description: Enable lua support
-    active: false
     dependencies:
         @ProgrammingLanguages-Main:Lua>=5.4.7
     kernelDependencies:
@@ -56,5 +52,5 @@ OPTIONS
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
