@@ -1,0 +1,16 @@
+ID
+    Taglib
+DATE
+    2024-02-17
+TITLE
+    Fixes compilation with taglib-2.0
+DESCRIPTION
+    Fixes compilation with taglib-2.0
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f38b5e99e772e7e5da6a8e47982095557c25d6cb5629700774f429111569336223cb67b98841f70237f79c799e43cb57d574c8fa5a4afb80a21ab5b1ab710de0
+ORDER
+    30
+STRIPLEVEL
+    1

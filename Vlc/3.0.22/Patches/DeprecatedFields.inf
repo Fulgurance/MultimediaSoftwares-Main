@@ -1,0 +1,18 @@
+ID
+    DeprecatedFields
+AUTHOR
+    Steve Lhomme <robux4@ycbcr.xyz>
+DATE
+    2025-01-14
+TITLE
+    avcodec/video: use frame flags instead of fields
+DESCRIPTION
+    Changes modules/codec/avcodec/video.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    82dca13f3cddc1c69e06a0a0add7069c21aae344976129a4bdeec8a32b28089c22ac749eb08929ac3e39e47ba77468c10f0510ce4b698d66b9a24bb4024cbed9
+ORDER
+    10
+STRIPLEVEL
+    1

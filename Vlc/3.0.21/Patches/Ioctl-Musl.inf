@@ -1,0 +1,14 @@
+ID
+    Ioctl-Musl
+TITLE
+    Ioctl Musl
+DESCRIPTION
+    Changes modules/access/v4l2/v4l2.h, modules/access/v4l2/lib.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f750e1149719999f722a743a079f7204a46bcdb3e3d748b93f14bcedea2a43040abc3fa977678c4c9d9365a2853cce5e3de1d9218fc5bcc39636872447bcb856
+ORDER
+    20
+STRIPLEVEL
+    1

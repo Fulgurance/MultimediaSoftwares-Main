@@ -1,0 +1,18 @@
+ID
+    MissingDefinitions
+AUTHOR
+    Dominik 'Rathann' Mierzejewski <dominik@greysector.net>
+DATE
+    2025-11-06
+TITLE
+    Fix build with FFmpeg 8
+DESCRIPTION
+    Changes modules/codec/avcodec/avcommon_compat.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    300942cfcdb07a750bd1ebedf3aab90180d86e8c257b38623fd9864718574d77fac4b387bd6f6589e85cce06c0ecf5d226f40d3106cc462986be522c803030b2
+ORDER
+    20
+STRIPLEVEL
+    1

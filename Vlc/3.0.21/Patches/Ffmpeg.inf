@@ -1,0 +1,18 @@
+ID
+    Ffmpeg
+AUTHOR
+    Steve Lhomme <robux4@ycbcr.xyz>
+DATE
+    2024-05-27
+TITLE
+    avcodec: remove libavutils checks that are always true based on configure checks
+DESCRIPTION
+    Fixes compilation with ffmpeg-7
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c2e2d512027ad8483ab5e0150a1ff614b77a9b0cbb8fdf0d2548131281ccea7c7979018c14a9f377ee0f745c4474c018eae1258cfdc781c5e5571b77dc0391f4
+ORDER
+    10
+STRIPLEVEL
+    1

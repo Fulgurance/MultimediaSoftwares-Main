@@ -1,0 +1,18 @@
+ID
+    Binutils
+AUTHOR
+    Rémi Denis-Courmont <remi@remlab.net>
+DATE
+    2023-08-06
+TITLE
+    avcodec/x86/mathops: clip constants used with shift instructions within inline assembly
+DESCRIPTION
+    Allow building with binutils-2.41.
+UPSTREAMSTATUS
+    Accepted
+CHECKSUM
+    0cdf9fcb7b973070f6a8f08d92da0f994c26e90ee94ea63cfcbfde78eb915beb3b67e1cb8c94ae094e77c04edfb217b74047e08c926f76b1f9b65b1b4cd0f187
+ORDER
+    10
+STRIPLEVEL
+    1

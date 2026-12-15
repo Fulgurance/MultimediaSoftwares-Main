@@ -1,0 +1,18 @@
+ID
+    Texinfo
+REFERENCEURL
+    https://ffmpeg.org/pipermail/ffmpeg-devel/2024-November/335575.html
+DATE
+    2025-01-02
+TITLE
+    Fixes building ffmpeg-7.1 with texinfo-7.2. The issue
+DESCRIPTION
+    Fixes building ffmpeg-7.1 with texinfo-7.2. The issue
+UPSTREAMSTATUS
+    Pending
+CHECKSUM
+    5442bcf1f82f6be10bee63db49347907afc59daa583399a178a805c16b92595494f8fabf6da3bec30c04e7bb0085207f9e9f54af123dcfbc38cebb9019dbf53c
+ORDER
+    20
+STRIPLEVEL
+    1

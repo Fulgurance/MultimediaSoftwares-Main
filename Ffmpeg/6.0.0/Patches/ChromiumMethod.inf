@@ -1,0 +1,16 @@
+ID
+    ChromiumMethod
+DATE
+    2022-07-23
+TITLE
+    The ffmpeg upstream is not willing to take this as a
+DESCRIPTION
+    The ffmpeg upstream is not willing to take this as a
+UPSTREAMSTATUS
+    Rejected
+CHECKSUM
+    143a4fad818120eb649af4751381e464ac73e5787373ad1835096b7915da3d111ff202811169a57349ba8b47f05b8abf63f3aae417497330690b8e18c58e4cad
+ORDER
+    20
+STRIPLEVEL
+    1
