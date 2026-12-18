@@ -2,6 +2,12 @@ FILES
     path: /etc/pulse/daemon.conf
     description: Audio server
     format: keyvalue
+    separator: =
+    comments:
+        #
+        ;
+    includes:
+        keyword: include
     entries:
         keyword: daemonize
         description: Run the audio server in the background
