@@ -90,3 +90,13 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /etc/xdg/Xwayland-session.d/00-pulseaudio-x11
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
