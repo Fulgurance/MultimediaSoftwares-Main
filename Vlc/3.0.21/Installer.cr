@@ -26,12 +26,12 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:      "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:      "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:           buildDirectoryPath,
                     environment:    {"BUILDCC" => "gcc"})
 
         if !option("Qt")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/applications/vlc.desktop")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/applications/vlc.desktop")
         end
     end
 

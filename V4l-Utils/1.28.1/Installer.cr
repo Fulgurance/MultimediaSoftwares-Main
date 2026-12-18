@@ -29,16 +29,16 @@ class Target < ISM::Software
 
         runNinjaCommand(arguments:      "install",
                         path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
+                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
         if !option("Qv4l2")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qv4l2")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/applications/qv4l2.desktop")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qv4l2")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/applications/qv4l2.desktop")
         end
 
         if !option("Qvidcap")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qvidcap")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/applications/qvidcap.desktop")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qvidcap")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/applications/qvidcap.desktop")
         end
     end
 
