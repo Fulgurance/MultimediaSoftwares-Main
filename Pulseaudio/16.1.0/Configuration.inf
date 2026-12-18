@@ -24,3 +24,214 @@ FILES
         description: Alternative sampling frequency in hertz
         type: integer
         minimum: 1
+
+        keyword: fail
+        description: Fail
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: allow-module-loading
+        description: Allow module loading
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: allow-exit
+        description: Allow exit
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: use-pid-file
+        description: Use pid file
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: system-instance
+        description: System instance
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: enable-shm
+        description: Enable shm
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: enable-memfd
+        description: Enable memfd
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: lock-memory
+        description: Lock memory
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: cpu-limit
+        description: Cpu limit
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: high-priority
+        description: High priority
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: nice-level
+        description: Nice level
+        type: integer
+        minimum: -20
+        maximum: 19
+
+        keyword: realtime-scheduling
+        description: Realtime scheduling
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: realtime-priority
+        description: Realtime priority
+        type: integer
+        minimum: 1
+        maximum: 99
+
+        keyword: exit-idle-time
+        description: Exit idle time
+        type: integer
+
+        keyword: scache-idle-time
+        description: Scache idle time
+        type: integer
+        minimum: 0
+
+        keyword: load-default-script-file
+        description: Load default script file
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: log-meta
+        description: Log meta
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: log-time
+        description: Log time
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: log-backtrace
+        description: Log backtrace
+        type: integer
+        minimum: 0
+
+        keyword: avoid-resampling
+        description: Avoid resampling
+        type: boolean
+
+        keyword: enable-remixing
+        description: Enable remixing
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: remixing-use-all-sink-channels
+        description: Remixing use all sink channels
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: remixing-produce-lfe
+        description: Remixing produce lfe
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: remixing-consume-lfe
+        description: Remixing consume lfe
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: lfe-crossover-freq
+        description: Lfe crossover freq
+        type: integer
+        minimum: 0
+
+        keyword: rescue-streams
+        description: Rescue streams
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: default-sample-channels
+        description: Default sample channels
+        type: integer
+        minimum: 0
+
+        keyword: default-fragments
+        description: Default fragments
+        type: integer
+        minimum: 0
+
+        keyword: default-fragment-size-msec
+        description: Default fragment size msec
+        type: integer
+        minimum: 0
+
+        keyword: enable-deferred-volume
+        description: Enable deferred volume
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: deferred-volume-safety-margin-usec
+        description: Deferred volume safety margin usec
+        type: integer
+        minimum: 0
+
+        keyword: deferred-volume-extra-delay-usec
+        description: Deferred volume extra delay usec
+        type: integer
+        minimum: 0
+
+        keyword: log-level
+        description: Minimum severity to log
+        type: enumeration
+        values:
+            debug
+            info
+            notice
+            warning
+            error
+
+        keyword: log-target
+        description: Log destination
+        type: string
+
+        keyword: resample-method
+        description: Audio resampling algorithm
+        type: string
+
+        keyword: default-channel-map
+        description: Default audio channel positions
+        type: list
+
+        keyword: default-sample-format
+        description: Default sample representation
+        type: string
+
+        keyword: shm-size-bytes
+        description: Shared memory size in bytes
+        type: integer
+        minimum: 0
