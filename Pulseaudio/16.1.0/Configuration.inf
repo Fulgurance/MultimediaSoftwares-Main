@@ -1,0 +1,26 @@
+FILES
+    path: /etc/pulse/daemon.conf
+    description: Audio server
+    format: keyvalue
+    entries:
+        keyword: daemonize
+        description: Run the audio server in the background
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: flat-volumes
+        description: Use a shared volume scale
+        type: boolean
+        enabledValue: yes
+        disabledValue: no
+
+        keyword: default-sample-rate
+        description: Default sampling frequency in hertz
+        type: integer
+        minimum: 1
+
+        keyword: alternate-sample-rate
+        description: Alternative sampling frequency in hertz
+        type: integer
+        minimum: 1
