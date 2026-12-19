@@ -17,8 +17,3 @@ DEPENDENCIES
         @MultimediaLibraries-Main:Lame>=3.100.0
         @MultimediaLibraries-Main:Portaudio>=19.7.0
         @ProgrammingTools-Main:Rapidjson>=1.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

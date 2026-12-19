@@ -15,8 +15,3 @@ DEPENDENCIES
         @BaseLibraries-Main:Glib>=2.82.2
         @MultimediaSoftwares-Main:Pipewire>=1.2.6
         @ProgrammingLanguages-Main:Lua>=5.4.7
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -23,8 +23,3 @@ DEPENDENCIES
         @MultimediaLibraries-Main:Libva>=2.19.0
         @BaseLibraries-Main:NlohmannJson>=3.7.3
         @MultimediaLibraries-Main:X264>=0.0.0-20230215
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

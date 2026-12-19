@@ -12,42 +12,29 @@ WEBSITE
     https://github.com/gjasny/v4l-utils
 DEPENDENCIES
         @ProgrammingLanguages-Main:Llvm>=16.0.5
-KERNELDEPENDENCIES
 OPTIONS
     name: Qv4l2
     description: Enable qv4l2 support
-    dependencies:
-    kernelDependencies:
 
     name: Qvidcap
     description: Enable qvidcap support
-    dependencies:
-    kernelDependencies:
 
     name: Alsa-Lib
     description: Enable alsa-lib support
     dependencies:
         @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
-    kernelDependencies:
 
     name: Glu
     description: Enable glu support
     dependencies:
         @GraphicsLibraries-Main:Glu>=9.0.3
-    kernelDependencies:
 
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
     dependencies:
         @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
-    kernelDependencies:
 
     name: Qtbase
     description: Enable qtbase support
     dependencies:
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
