@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/PulseAudio/
 DEPENDENCIES
-        @MultimediaLibraries-Main:Libsndfile>=1.2.2
-        @ProgrammingTools-Main:Check>=0.15.2
-        @Xml-Main:Xml-Parser>=2.46.0
+    @MultimediaLibraries-Main:Libsndfile>=1.2.2
+    @ProgrammingTools-Main:Check>=0.15.2
+    @Xml-Main:Xml-Parser>=2.46.0
 OPTIONS
     name: Alsa-Lib
     description: Enable alsa-lib support

@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/pipewire/pipewire/
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
     name: Bluez
     description: Enable bluez support

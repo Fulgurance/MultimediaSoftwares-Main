@@ -11,13 +11,13 @@ DESCRIPTION
 WEBSITE
     https://github.com/mpv-player/mpv
 DEPENDENCIES
-        @MultimediaLibraries-Main:Alsa-Lib>=1.2.12
-        @MultimediaSoftwares-Main:Ffmpeg>=7.1.0
-        @MultimediaLibraries-Main:Libass>=0.17.3
-        @MultimediaLibraries-Main:Libplacebo>=7.349.0
-        @GraphicsLibraries-Main:Mesa>=24.1.5
-        @MultimediaSoftwares-Main:Pulseaudio>=17.0.0
-        @XorgBase-Main:LibXpresent>=1.0.1
+    @MultimediaLibraries-Main:Alsa-Lib>=1.2.12
+    @MultimediaSoftwares-Main:Ffmpeg>=7.1.0
+    @MultimediaLibraries-Main:Libass>=0.17.3
+    @MultimediaLibraries-Main:Libplacebo>=7.349.0
+    @GraphicsLibraries-Main:Mesa>=24.1.5
+    @MultimediaSoftwares-Main:Pulseaudio>=17.0.0
+    @XorgBase-Main:LibXpresent>=1.0.1
 OPTIONS
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support

@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/alsa-project/alsa-utils
 DEPENDENCIES
-        @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
+    @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
 OPTIONS
     name: Openrc
     description: Enable openrc support

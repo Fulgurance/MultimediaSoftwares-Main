@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/gjasny/v4l-utils
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Llvm>=16.0.5
+    @ProgrammingLanguages-Main:Llvm>=16.0.5
 OPTIONS
     name: Qv4l2
     description: Enable qv4l2 support
