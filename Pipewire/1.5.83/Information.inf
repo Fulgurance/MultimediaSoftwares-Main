@@ -101,7 +101,12 @@ OPTIONS
     dependencies:
         @Utilities-Main:Valgrind>=3.21.0
 
-    name: Xorg-Libraries
-    description: Enable xorg-libraries support
+    name: X11
+    description: Enable X11 integration through Xlib and XCB
     dependencies:
-        @XorgBase-Main:Xorg-Libraries>=0.0.0
+        @XorgBase-Main:LibX11>=1.8.6
+
+    name: Xfixes
+    description: Enable XFixes support for X11 display integration
+    dependencies:
+        @XorgBase-Main:LibXfixes>=6.0.1

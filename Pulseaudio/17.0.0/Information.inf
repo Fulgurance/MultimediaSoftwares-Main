@@ -42,7 +42,11 @@ OPTIONS
     dependencies:
         @MultimediaLibraries-Main:Speex>=1.2.1
 
-    name: Xorg-Libraries
-    description: Enable xorg-libraries support
+    name: X11
+    description: Build the X11 audio integration modules
     dependencies:
-        @XorgBase-Main:Xorg-Libraries>=0.0.0
+        @XorgBase-Main:LibX11>=1.8.6
+        @XorgBase-Main:Libxcb>=1.16.0
+        @XorgBase-Main:LibIce>=1.1.1
+        @GraphicsLibraries-Main:LibSm>=1.2.4
+        @XorgBase-Main:LibXtst>=1.2.4
