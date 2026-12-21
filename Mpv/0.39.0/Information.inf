@@ -1,5 +1,3 @@
-PORT
-    MultimediaSoftwares-Main
 NAME
     Mpv
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Command line video player
+    Plays audio and video files with configurable rendering, subtitles and controls.
 WEBSITE
     https://github.com/mpv-player/mpv
 DEPENDENCIES

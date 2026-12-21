@@ -1,5 +1,3 @@
-PORT
-    MultimediaSoftwares-Main
 NAME
     Obs-Studio
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Free and open source software for video recording and live streaming.
+    Records and broadcasts live video from scenes combining cameras, windows and audio.
 WEBSITE
     https://obsproject.com/
 DEPENDENCIES

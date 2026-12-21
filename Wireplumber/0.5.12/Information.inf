@@ -1,5 +1,3 @@
-PORT
-    MultimediaSoftwares-Main
 NAME
     Wireplumber
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Session / policy manager implementation for PipeWire
+    Manages PipeWire sessions and applies policies for connecting devices and streams.
 WEBSITE
     https://gitlab.freedesktop.org/pipewire/wireplumber
 DEPENDENCIES
