@@ -3,47 +3,47 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:      "--prefix=/usr  \
+        runConfigureCommand(arguments:      "--prefix=/usr  \
                                         --disable-libva \
                                         --disable-lua   \
                                         --disable-a52   \
                                         --disable-libplacebo    \
                                         --disable-xcb   \
-                                        #{option("Alsa-Lib") ? "--enable-alsa" : "--disable-alsa"}  \
-                                        #{option("Qt") ? "--enable-qt" : "--disable-qt"}  \
-                                        #{option("Ffmpeg") ? "--enable-avcodec" : "--disable-avcodec"}",
-                        path:           buildDirectoryPath,
+                                        #{option(name: "Alsa-Lib") ? "--enable-alsa" : "--disable-alsa"}  \
+                                        #{option(name: "Qt") ? "--enable-qt" : "--disable-qt"}  \
+                                        #{option(name: "Ffmpeg") ? "--enable-avcodec" : "--disable-avcodec"}",
+                        path:           buildPath,
                         environment:    {"BUILDCC" => "gcc"})
     end
 
     def build
         super
 
-        makeSource( path: buildDirectoryPath,
+        runMakeCommand( path: buildPath,
                     environment: {"BUILDCC" => "gcc"})
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:      "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:           buildDirectoryPath,
+        runMakeCommand( arguments:      "DESTDIR=#{stagedPath} install",
+                    path:           buildPath,
                     environment:    {"BUILDCC" => "gcc"})
 
-        if !option("Qt")
-            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/applications/vlc.desktop")
+        if !option(name: "Qt")
+            deleteFile(path: "#{stagedPath}/usr/share/applications/vlc.desktop")
         end
     end
 
     def install
         super
 
-        if softwareIsInstalled("@GraphicsLibraries-Main:Gtk")
-            runGtkUpdateIconCacheCommand("-qtf /usr/share/icons/hicolor")
+        if softwareIsInstalled(softwareName: "@GraphicsLibraries-Main:Gtk")
+            runGtkUpdateIconCacheCommand(arguments: "-qtf /usr/share/icons/hicolor")
         end
 
-        if softwareIsInstalled("@Utilities-Main:Desktop-File-Utils")
-            runUpdateDesktopDatabaseCommand("-q")
+        if softwareIsInstalled(softwareName: "@Utilities-Main:Desktop-File-Utils")
+            runUpdateDesktopDatabaseCommand(arguments: "-q")
         end
     end
 

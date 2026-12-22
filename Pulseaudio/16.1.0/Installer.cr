@@ -18,7 +18,7 @@ class Target < ISM::Software
 
         platformOptions = Default::Disabled
 
-        if option(Default::Feature)
+        if option(name: Default::Feature)
             platformOptions = Default::Enabled
         end
 
@@ -31,7 +31,7 @@ class Target < ISM::Software
                                     -Ddatabase=gdbm                         \
                                     -Ddoxygen=false                         \
                                     -Dbluez5=disabled",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -39,7 +39,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -48,11 +48,11 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        if option("Dbus")
-            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}etc/dbus-1/system.d/pulseaudio-system.conf")
+        if option(name: "Dbus")
+            deleteFile(path: "#{stagedPath}etc/dbus-1/system.d/pulseaudio-system.conf")
         end
     rescue ismFailure
         ISM::Error.propagate(ismFailure)

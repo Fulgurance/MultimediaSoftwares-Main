@@ -3,48 +3,47 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr                                          \
+        runConfigureCommand(arguments:  "--prefix=/usr                                          \
                                     --enable-gpl                                            \
                                     --enable-version3                                       \
                                     --enable-nonfree                                        \
                                     --disable-static                                        \
                                     --enable-shared                                         \
                                     --disable-debug                                         \
-                                    #{option("Libaom") ? "--enable-libaom" : ""}            \
-                                    #{option("Libass") ? "--enable-libass" : ""}            \
-                                    #{option("Fdk-Aac") ? "--enable-libfdk-aac" : ""}       \
-                                    #{option("FreeType") ? "--enable-libfreetype " : ""}    \
-                                    #{option("Lame") ? "--enable-libmp3lame" : ""}          \
-                                    #{option("Opus") ? "--enable-libopus" : ""}             \
-                                    #{option("Libtheora") ? "--enable-libtheora" : ""}      \
-                                    #{option("Libvorbis") ? "--enable-libvorbis" : ""}      \
-                                    #{option("Libvpx") ? "--enable-libvpx" : ""}            \
-                                    #{option("X264") ? "--enable-libx264" : ""}             \
-                                    #{option("X265") ? "--enable-libx265" : ""}             \
+                                    #{option(name: "Libaom") ? "--enable-libaom" : ""}            \
+                                    #{option(name: "Libass") ? "--enable-libass" : ""}            \
+                                    #{option(name: "Fdk-Aac") ? "--enable-libfdk-aac" : ""}       \
+                                    #{option(name: "FreeType") ? "--enable-libfreetype " : ""}    \
+                                    #{option(name: "Lame") ? "--enable-libmp3lame" : ""}          \
+                                    #{option(name: "Opus") ? "--enable-libopus" : ""}             \
+                                    #{option(name: "Libtheora") ? "--enable-libtheora" : ""}      \
+                                    #{option(name: "Libvorbis") ? "--enable-libvorbis" : ""}      \
+                                    #{option(name: "Libvpx") ? "--enable-libvpx" : ""}            \
+                                    #{option(name: "X264") ? "--enable-libx264" : ""}             \
+                                    #{option(name: "X265") ? "--enable-libx265" : ""}             \
                                     --enable-openssl                                        \
                                     --docdir=/usr/share/doc/#{versionName}",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
 
-        runGccCommand(  arguments:  "tools/qt-faststart.c -o tools/qt-faststart",
-                        path:       buildDirectoryPath)
+        runGccCommand(source: "tools/qt-faststart.c", output: "tools/qt-faststart", type: :build)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/bin")
+        createDirectory(path: "#{stagedPath}usr/bin")
 
-        copyFile(   "#{buildDirectoryPath}tools/qt-faststart",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/bin/qt-faststart")
+        copyFile(   path: "#{buildPath}tools/qt-faststart",
+                    targetPath: "#{stagedPath}usr/bin/qt-faststart")
     end
 
 end

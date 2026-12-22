@@ -14,32 +14,32 @@ class Target < ISM::Software
                                     --prefix=/usr                           \
                                     --buildtype=release                     \
                                     -Dx11=enabled",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
     def install
         super
 
-        if softwareIsInstalled("@GraphicsLibraries-Main:Gtk")
-            runGtkUpdateIconCacheCommand("-qtf /usr/share/icons/hicolor")
+        if softwareIsInstalled(softwareName: "@GraphicsLibraries-Main:Gtk")
+            runGtkUpdateIconCacheCommand(arguments: "-qtf /usr/share/icons/hicolor")
         end
 
-        if softwareIsInstalled("@Utilities-Main:Desktop-File-Utils")
-            runUpdateDesktopDatabaseCommand("-q")
+        if softwareIsInstalled(softwareName: "@Utilities-Main:Desktop-File-Utils")
+            runUpdateDesktopDatabaseCommand(arguments: "-q")
         end
     end
 

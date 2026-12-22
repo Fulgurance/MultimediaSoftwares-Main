@@ -21,11 +21,11 @@ class Target < ISM::Software
 
         platformOptions = Default::Disabled
 
-        if option(Default::Feature)
+        if option(name: Default::Feature)
             platformOptions = Default::Enabled
         end
 
-        if option(Default::Fixes)
+        if option(name: Default::Fixes)
             platformOptions += Default::FixesEnabled
         else
             platformOptions += Default::FixesDisabled
@@ -38,7 +38,7 @@ class Target < ISM::Software
                                     #{platformOptions}                      \
                                     --buildtype=release                     \
                                     -Dsession-managers=\"[]\"",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -46,7 +46,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -55,8 +55,8 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

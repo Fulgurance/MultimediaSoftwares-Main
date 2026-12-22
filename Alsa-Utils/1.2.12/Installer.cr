@@ -4,33 +4,33 @@ class Target < ISM::Software
         super
 
         runAutoreconfCommand(   arguments: "-fiv",
-                                path: buildDirectoryPath)
+                                path: buildPath)
     end
 
     def configure
         super
 
-        configureSource(arguments:  "--disable-alsaconf \
+        runConfigureCommand(arguments:  "--disable-alsaconf \
                                     --disable-bat       \
                                     --disable-xmlto     \
                                     --with-curses=ncursesw",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        if option("Openrc")
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Alsasound-Init.d",
+        if option(name: "Openrc")
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Alsasound-Init.d",
                                                 name:   "alsasound")
         end
     end
@@ -38,13 +38,13 @@ class Target < ISM::Software
     def install
         super
 
-        runAlsactlCommand("-L store")
+        runAlsactlCommand(arguments: "-L store")
     end
 
     def deploy
         if autoDeployServices
-            if option("Openrc")
-                runRcUpdateCommand("add alsasound boot")
+            if option(name: "Openrc")
+                runRcUpdateCommand(arguments: "add alsasound boot")
             end
         end
     end
