@@ -10,6 +10,10 @@ WEBSITE
     https://github.com/gjasny/v4l-utils
 DEPENDENCIES
     @ProgrammingLanguages-Main:Llvm>=16.0.5
+KERNELDEPENDENCIES
+    CONFIG_MEDIA_SUPPORT
+    CONFIG_MEDIA_CAMERA_SUPPORT
+    CONFIG_VIDEO_DEV
 OPTIONS
     name: Qv4l2
     description: Enable qv4l2 support
