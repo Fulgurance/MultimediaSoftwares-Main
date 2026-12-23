@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/pipewire/wireplumber
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @Utilities-Main:Elogind>=252.9.0
     @BaseLibraries-Main:Glib>=2.82.2
     @MultimediaSoftwares-Main:Pipewire>=1.2.6

@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/gjasny/v4l-utils
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @ProgrammingLanguages-Main:Llvm>=16.0.5
 KERNELDEPENDENCIES
     CONFIG_MEDIA_SUPPORT

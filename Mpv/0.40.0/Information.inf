@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/mpv-player/mpv
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @MultimediaLibraries-Main:Alsa-Lib>=1.2.12
     @MultimediaSoftwares-Main:Ffmpeg>=7.1.0
     @MultimediaLibraries-Main:Libass>=0.17.3

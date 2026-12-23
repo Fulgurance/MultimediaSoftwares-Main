@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/pipewire/pipewire/
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
     name: Bluez

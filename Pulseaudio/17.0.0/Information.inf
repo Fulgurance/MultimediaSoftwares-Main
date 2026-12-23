@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/PulseAudio/
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @MultimediaLibraries-Main:Libsndfile>=1.2.2
     @ProgrammingTools-Main:Check>=0.15.2
     @PerlLibraries-Main:Xml-Parser>=2.46.0
