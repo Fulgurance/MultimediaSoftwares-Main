@@ -95,3 +95,13 @@ OPTIONS
     description: Enable sdl2 support
     dependencies:
         @MultimediaLibraries-Main:Sdl2>=2.28.2
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-gpl --enable-version3 --enable-nonfree --disable-static --enable-shared --disable-debug {{--enable-libaom|}} {{--enable-libass|}} {{--enable-libfdk-aac|}} {{--enable-libfreetype|}} {{--enable-libmp3lame|}} {{--enable-libopus|}} {{--enable-libtheora|}} {{--enable-libvorbis|}} {{--enable-libvpx|}} {{--enable-libx264|}} {{--enable-libx265|}} --enable-openssl --docdir=/usr/share/doc/${versionName}
+    phases: Configure

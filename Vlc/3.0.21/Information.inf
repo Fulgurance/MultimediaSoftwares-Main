@@ -257,3 +257,13 @@ OPTIONS
     description: Enable xdg-utils support
     dependencies:
         @Utilities-Main:Xdg-Utils>=1.1.3
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-libva --disable-lua --disable-a52 --disable-libplacebo --disable-xcb {{--enable-alsa|--disable-alsa}} {{--enable-qt|--disable-qt}} {{--enable-avcodec|--disable-avcodec}}
+    phases: Configure

@@ -10,11 +10,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--disable-alsaconf \
-                                    --disable-bat       \
-                                    --disable-xmlto     \
-                                    --with-curses=ncursesw",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--disable-alsaconf \
+                                 --disable-bat       \
+                                 --disable-xmlto     \
+                                 --with-curses=ncursesw",
+                     path: buildPath)
     end
 
     def build

@@ -40,3 +40,13 @@ OPTIONS
     description: Enable qtbase support
     dependencies:
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-static
+    phases: Configure

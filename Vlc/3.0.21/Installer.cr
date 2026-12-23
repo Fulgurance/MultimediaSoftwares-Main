@@ -3,17 +3,18 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:      "--prefix=/usr  \
-                                        --disable-libva \
-                                        --disable-lua   \
-                                        --disable-a52   \
-                                        --disable-libplacebo    \
-                                        --disable-xcb   \
-                                        #{option(name: "Alsa-Lib") ? "--enable-alsa" : "--disable-alsa"}  \
-                                        #{option(name: "Qt") ? "--enable-qt" : "--disable-qt"}  \
-                                        #{option(name: "Ffmpeg") ? "--enable-avcodec" : "--disable-avcodec"}",
-                        path:           buildPath,
-                        environment:    {"BUILDCC" => "gcc"})
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr  \
+                                 --disable-libva \
+                                 --disable-lua   \
+                                 --disable-a52   \
+                                 --disable-libplacebo    \
+                                 --disable-xcb   \
+                                 #{option(name: "Alsa-Lib") ? "--enable-alsa" : "--disable-alsa"}  \
+                                 #{option(name: "Qt") ? "--enable-qt" : "--disable-qt"}  \
+                                 #{option(name: "Ffmpeg") ? "--enable-avcodec" : "--disable-avcodec"}",
+                     path: buildPath,
+                     environment: {"BUILDCC" => "gcc"})
     end
 
     def build
