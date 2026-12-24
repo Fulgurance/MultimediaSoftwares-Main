@@ -33,7 +33,7 @@ OPTIONS
     description: Enable pulseaudio support
     active: true
     dependencies:
-        @MultimediaSoftwares-Main:Pulseaudio>=16.1.0
+        @MultimediaSoftwares-Main:Pulseaudio>=16.1
 
     name: Sbc
     description: Enable sbc support
@@ -65,12 +65,12 @@ OPTIONS
     description: Enable ffmpeg support
     active: true
     dependencies:
-        @MultimediaSoftwares-Main:Ffmpeg>=6.0.0
+        @MultimediaSoftwares-Main:Ffmpeg>=6.0
 
     name: Libcanberra
     description: Enable libcanberra support
     dependencies:
-        @MultimediaLibraries-Main:Libcanberra>=0.30.0
+        @MultimediaLibraries-Main:Libcanberra>=0.30
 
     name: Libdrm
     description: Enable libdrm support
@@ -80,7 +80,7 @@ OPTIONS
     name: Libxcb
     description: Enable libxcb support
     dependencies:
-        @XorgBase-Main:Libxcb>=1.16.0
+        @XorgBase-Main:Libxcb>=1.16
 
     name: Libsndfile
     description: Enable libsndfile support

@@ -1,7 +1,7 @@
 NAME
     Pulseaudio
 VERSION
-    16.1.0
+    17.0
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -13,6 +13,7 @@ DEPENDENCIES
     @MultimediaLibraries-Main:Libsndfile>=1.2.2
     @ProgrammingTools-Main:Check>=0.15.2
     @PerlLibraries-Main:Xml-Parser>=2.46.0
+    @SystemUsers-Main:Pulse>=0.1.0
 OPTIONS
     name: Alsa-Lib
     description: Enable alsa-lib support
@@ -46,7 +47,7 @@ OPTIONS
     description: Build the X11 audio integration modules
     dependencies:
         @XorgBase-Main:LibX11>=1.8.6
-        @XorgBase-Main:Libxcb>=1.16.0
+        @XorgBase-Main:Libxcb>=1.16
         @XorgBase-Main:LibIce>=1.1.1
         @GraphicsLibraries-Main:LibSm>=1.2.4
         @XorgBase-Main:LibXtst>=1.2.4

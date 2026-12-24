@@ -15,7 +15,7 @@ OPTIONS
     description: Enable opencl-icd-loader support
     active: true
     dependencies:
-        @BaseLibraries-Main:Opencl-Headers>=0.0.0-20241024
+        @BaseLibraries-Main:Opencl-Headers>=20241024
 
     name: Nv-Codec-Headers
     description: Enable nv-codec-headers support
@@ -46,7 +46,7 @@ OPTIONS
     name: Lame
     description: Enable lame support
     dependencies:
-        @MultimediaLibraries-Main:Lame>=3.100.0
+        @MultimediaLibraries-Main:Lame>=3.100
 
     name: Libtheora
     description: Enable libtheora support
@@ -73,7 +73,7 @@ OPTIONS
     description: Enable x264 support
     active: true
     dependencies:
-        @MultimediaLibraries-Main:X264>=0.0.0-20230215
+        @MultimediaLibraries-Main:X264>=20230215
 
     name: X265
     description: Enable x265 support
@@ -85,7 +85,7 @@ OPTIONS
     description: Enable nasm support
     active: true
     dependencies:
-        @ProgrammingTools-Main:Nasm>=2.16.1
+        @ProgrammingTools-Main:Nasm>=2.16.01
 
     name: Yasm
     description: Enable yasm support

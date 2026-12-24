@@ -1,0 +1,10 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 30
+    releases:
+        30.2.3
+
+    name: 32
+    releases:
+        32.0.2

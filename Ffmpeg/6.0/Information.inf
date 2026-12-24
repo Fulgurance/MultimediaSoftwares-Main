@@ -1,7 +1,7 @@
 NAME
     Ffmpeg
 VERSION
-    8.0.0
+    6.0
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -11,18 +11,6 @@ WEBSITE
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
-    name: Opencl-Icd-Loader
-    description: Enable opencl-icd-loader support
-    active: true
-    dependencies:
-        @BaseLibraries-Main:Opencl-Headers>=0.0.0-20241024
-
-    name: Nv-Codec-Headers
-    description: Enable nv-codec-headers support
-    active: true
-    dependencies:
-        @GraphicsLibraries-Main:Nv-Codec-Headers>=0.0.0-20241024
-
     name: Libaom
     description: Enable libaom support
     dependencies:
@@ -46,7 +34,7 @@ OPTIONS
     name: Lame
     description: Enable lame support
     dependencies:
-        @MultimediaLibraries-Main:Lame>=3.100.0
+        @MultimediaLibraries-Main:Lame>=3.100
 
     name: Libtheora
     description: Enable libtheora support
@@ -65,27 +53,23 @@ OPTIONS
 
     name: Opus
     description: Enable opus support
-    active: true
     dependencies:
-        @MultimediaLibraries-Main:Opus>=1.5.2
+        @MultimediaLibraries-Main:Opus>=1.3.1
 
     name: X264
     description: Enable x264 support
-    active: true
     dependencies:
-        @MultimediaLibraries-Main:X264>=0.0.0-20230215
+        @MultimediaLibraries-Main:X264>=20230215
 
     name: X265
     description: Enable x265 support
-    active: true
     dependencies:
         @MultimediaLibraries-Main:X265>=0.0.0-20230215
 
     name: Nasm
     description: Enable nasm support
-    active: true
     dependencies:
-        @ProgrammingTools-Main:Nasm>=2.16.1
+        @ProgrammingTools-Main:Nasm>=2.16.01
 
     name: Yasm
     description: Enable yasm support
@@ -111,12 +95,6 @@ OPTIONS
     description: Enable sdl2 support
     dependencies:
         @MultimediaLibraries-Main:Sdl2>=2.28.2
-
-    name: Mesa
-    description: Enable mesa support
-    active: true
-    dependencies:
-        @GraphicsLibraries-Main:Mesa>=23.1.6
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -125,5 +103,5 @@ ALLOWEDLOCALTOOLS
     phases: Configure
 ALLOWEDARGUMENTS
     tool: Configure
-    sequence: --prefix=/usr --enable-gpl --enable-version3 --enable-nonfree --disable-static --enable-shared --disable-debug {{--enable-libaom|}} {{--enable-libass|}} {{--enable-libfdk-aac|}} {{--enable-libfreetype|}} {{--enable-libmp3lame|}} {{--enable-libopus|}} {{--enable-libtheora|}} {{--enable-libvorbis|}} {{--enable-libvpx|}} {{--enable-libx264|}} {{--enable-libx265|}} {{--enable-opencl|}} {{--enable-opencl|}} {{--enable-nvdec|}} {{--enable-nvenc|}} --enable-openssl {{--enable-asm|--disable-asm}} --disable-doc
+    sequence: --prefix=/usr --enable-gpl --enable-version3 --enable-nonfree --disable-static --enable-shared --disable-debug {{--enable-libaom|}} {{--enable-libass|}} {{--enable-libfdk-aac|}} {{--enable-libfreetype|}} {{--enable-libmp3lame|}} {{--enable-libopus|}} {{--enable-libtheora|}} {{--enable-libvorbis|}} {{--enable-libvpx|}} {{--enable-libx264|}} {{--enable-libx265|}} --enable-openssl --docdir=/usr/share/doc/${versionName}
     phases: Configure

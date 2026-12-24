@@ -15,7 +15,7 @@ DEPENDENCIES
     @MultimediaLibraries-Main:Libass>=0.17.3
     @MultimediaLibraries-Main:Libplacebo>=7.349.0
     @GraphicsLibraries-Main:Mesa>=24.1.5
-    @MultimediaSoftwares-Main:Pulseaudio>=17.0.0
+    @MultimediaSoftwares-Main:Pulseaudio>=17.0
     @XorgBase-Main:LibXpresent>=1.0.1
 OPTIONS
     name: Libjpeg-Turbo

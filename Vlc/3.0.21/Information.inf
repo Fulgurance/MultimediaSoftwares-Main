@@ -25,7 +25,7 @@ OPTIONS
     description: Enable ffmpeg support
     active: true
     dependencies:
-        @MultimediaSoftwares-Main:Ffmpeg>=6.0.0
+        @MultimediaSoftwares-Main:Ffmpeg>=6.0
 
     name: Liba52
     description: Enable liba52 support
@@ -175,7 +175,7 @@ OPTIONS
     name: X264
     description: Enable x264 support
     dependencies:
-        @MultimediaLibraries-Main:X264>=0.0.0+20230215
+        @MultimediaLibraries-Main:X264>=20230215
 
     name: Aalib
     description: Enable aalib support
@@ -215,7 +215,7 @@ OPTIONS
     name: Pulseaudio
     description: Enable pulseaudio support
     dependencies:
-        @MultimediaSoftwares-Main:Pulseaudio>=16.1.0
+        @MultimediaSoftwares-Main:Pulseaudio>=16.1
 
     name: Libsamplerate
     description: Enable libsamplerate support
@@ -225,7 +225,7 @@ OPTIONS
     name: Qt
     description: Enable qt support
     dependencies:
-        @QtLibraries-Main:Qtsvg>=5.0.0 ~ <6.0.0
+        @QtLibraries-Main:Qtsvg[5]>=5.0.0
         @QtLibraries-Main:Qtx11extras>=5.0.0 ~ <6.0.0
 
     name: Avahi
