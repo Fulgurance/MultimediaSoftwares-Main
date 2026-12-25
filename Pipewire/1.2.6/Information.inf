@@ -15,7 +15,7 @@ OPTIONS
     name: Bluez
     description: Enable bluez support
     dependencies:
-        @Utilities-Main:Bluez>=5.68.0
+        @NetworkingSoftwares-Main:Bluez>=5.68.0
 
     name: Dbus
     description: Enable dbus support
@@ -75,7 +75,7 @@ OPTIONS
     name: Libdrm
     description: Enable libdrm support
     dependencies:
-        @MultimediaLibraries-Main:Libdrm>=2.4.115
+        @GraphicsLibraries-Main:Libdrm>=2.4.115
 
     name: Libxcb
     description: Enable libxcb support
