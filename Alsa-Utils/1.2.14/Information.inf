@@ -28,3 +28,10 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --disable-alsaconf --disable-bat --disable-xmlto --with-curses=ncursesw
     phases: Configure
+SERVICES
+    name: alsasound
+    stage: Boot
+    activation: Automatic
+    option: Openrc
+    definitions:
+        Openrc: Work/Alsasound-Init.d

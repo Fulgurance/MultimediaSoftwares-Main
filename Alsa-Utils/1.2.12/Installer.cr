@@ -30,24 +30,6 @@ class Target < ISM::Software
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
                     path:       buildPath)
 
-        if option(name: "Openrc")
-            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Alsasound-Init.d",
-                                                name:   "alsasound")
-        end
-    end
-
-    def install
-        super
-
-        runAlsactlCommand(arguments: "-L store")
-    end
-
-    def deploy
-        if autoDeployServices
-            if option(name: "Openrc")
-                runRcUpdateCommand(arguments: "add alsasound boot")
-            end
-        end
     end
 
 end

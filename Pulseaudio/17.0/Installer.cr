@@ -9,8 +9,6 @@ class Target < ISM::Software
     def prepare
         @buildDirectory = true
         super
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def configure
@@ -32,16 +30,12 @@ class Target < ISM::Software
                                     -Ddoxygen=false                         \
                                     -Dbluez5=disabled",
                         path:       sourcePath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def build
         super
 
         runNinjaCommand(path: buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def prepareInstallation
@@ -50,8 +44,6 @@ class Target < ISM::Software
         runNinjaCommand(arguments:      "install",
                         path:           buildPath,
                         environment:    {"DESTDIR" => "#{stagedPath}"})
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
 end

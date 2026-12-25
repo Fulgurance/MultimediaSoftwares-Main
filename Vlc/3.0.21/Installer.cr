@@ -36,16 +36,4 @@ class Target < ISM::Software
         end
     end
 
-    def install
-        super
-
-        if softwareIsInstalled(softwareName: "@GraphicsLibraries-Main:Gtk")
-            runGtkUpdateIconCacheCommand(arguments: "-qtf /usr/share/icons/hicolor")
-        end
-
-        if softwareIsInstalled(softwareName: "@Utilities-Main:Desktop-File-Utils")
-            runUpdateDesktopDatabaseCommand(arguments: "-q")
-        end
-    end
-
 end
