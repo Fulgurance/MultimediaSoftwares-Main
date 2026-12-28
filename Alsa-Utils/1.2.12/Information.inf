@@ -10,6 +10,15 @@ WEBSITE
     https://github.com/alsa-project/alsa-utils
 DEPENDENCIES
     @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
+BUILDDEPENDENCIES
+    @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
+    @ProgrammingTools-Main:Autoconf
+    @ProgrammingTools-Main:Automake
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SOUND
     CONFIG_SND
@@ -17,6 +26,8 @@ OPTIONS
     name: Openrc
     description: Enable openrc support
     dependencies:
+        @InitSystems-Main:Openrc>=0.46.0
+    buildDependencies:
         @InitSystems-Main:Openrc>=0.46.0
 ALLOWEDLOCALTOOLS
     name: Configure

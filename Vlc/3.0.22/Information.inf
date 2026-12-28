@@ -10,15 +10,26 @@ WEBSITE
     https://github.com/videolan/vlc
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Alsa-Lib
     description: Enable alsa-lib support
     dependencies:
         @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
+    buildDependencies:
+        @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
 
     name: Desktop-File-Utils
     description: Enable desktop-file-util support
     dependencies:
+        @Utilities-Main:Desktop-File-Utils>=0.26.0
+    buildDependencies:
         @Utilities-Main:Desktop-File-Utils>=0.26.0
 
     name: Ffmpeg
@@ -26,200 +37,280 @@ OPTIONS
     active: true
     dependencies:
         @MultimediaSoftwares-Main:Ffmpeg>=6.0
+    buildDependencies:
+        @MultimediaSoftwares-Main:Ffmpeg>=6.0
 
     name: Liba52
     description: Enable liba52 support
     dependencies:
+        @MultimediaLibraries-Main:Liba52>=0.7.4
+    buildDependencies:
         @MultimediaLibraries-Main:Liba52>=0.7.4
 
     name: Libgcrypt
     description: Enable libgcrypt support
     dependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
+    buildDependencies:
+        @SecurityLibraries-Main:Libgcrypt>=1.10.2
 
     name: Libmad
     description: Enable libmad support
     dependencies:
+        @MultimediaLibraries-Main:Libmad>=0.15.1+b
+    buildDependencies:
         @MultimediaLibraries-Main:Libmad>=0.15.1+b
 
     name: Lua
     description: Enable lua support
     dependencies:
         @ProgrammingLanguages-Main:Lua>=5.2.4
+    buildDependencies:
+        @ProgrammingLanguages-Main:Lua>=5.2.4
 
     name: Dbus
     description: Enable dbus support
     dependencies:
+        @Utilities-Main:Dbus>=1.14.8
+    buildDependencies:
         @Utilities-Main:Dbus>=1.14.8
 
     name: Libidn
     description: Enable libidn support
     dependencies:
         @BaseLibraries-Main:Libidn>=1.41.0
+    buildDependencies:
+        @BaseLibraries-Main:Libidn>=1.41.0
 
     name: Libssh2
     description: Enable libssh2 support
     dependencies:
+        @NetworkingLibraries-Main:Libssh2>=1.11.0
+    buildDependencies:
         @NetworkingLibraries-Main:Libssh2>=1.11.0
 
     name: Libarchive
     description: Enable libarchive support
     dependencies:
         @BaseLibraries-Main:Libarchive>=3.7.1
+    buildDependencies:
+        @BaseLibraries-Main:Libarchive>=3.7.1
 
     name: Libcddb
     description: Enable libcddb support
     dependencies:
+        @NetworkingLibraries-Main:Libcddb>=1.3.2
+    buildDependencies:
         @NetworkingLibraries-Main:Libcddb>=1.3.2
 
     name: Libdv
     description: Enable libdv support
     dependencies:
         @MultimediaLibraries-Main:Libdv>=1.0.0
+    buildDependencies:
+        @MultimediaLibraries-Main:Libdv>=1.0.0
 
     name: Libdvdcss
     description: Enable libdvdcss support
     dependencies:
+        @MultimediaLibraries-Main:Libdvdcss>=1.4.3
+    buildDependencies:
         @MultimediaLibraries-Main:Libdvdcss>=1.4.3
 
     name: Libdvdread
     description: Enable libdvdread support
     dependencies:
         @MultimediaLibraries-Main:Libdvdread>=6.1.3
+    buildDependencies:
+        @MultimediaLibraries-Main:Libdvdread>=6.1.3
 
     name: Libdvdnav
     description: Enable libdvdnav support
     dependencies:
+        @MultimediaLibraries-Main:Libdvdnav>=6.1.1
+    buildDependencies:
         @MultimediaLibraries-Main:Libdvdnav>=6.1.1
 
     name: Opencv
     description: Enable opencv support
     dependencies:
         @GraphicsLibraries-Main:Opencv>=4.8.0
+    buildDependencies:
+        @GraphicsLibraries-Main:Opencv>=4.8.0
 
     name: Samba
     description: Enable samba support
     dependencies:
+        @NetworkingSoftwares-Main:Samba>=4.18.6
+    buildDependencies:
         @NetworkingSoftwares-Main:Samba>=4.18.6
 
     name: V4l-Utils
     description: Enable v4l-utils support
     dependencies:
         @MultimediaSoftwares-Main:V4l-Utils>=1.24.1
+    buildDependencies:
+        @MultimediaSoftwares-Main:V4l-Utils>=1.24.1
 
     name: Libogg
     description: Enable libogg support
     dependencies:
+        @MultimediaLibraries-Main:Libogg>=1.3.5
+    buildDependencies:
         @MultimediaLibraries-Main:Libogg>=1.3.5
 
     name: Faad2
     description: Enable faad2 support
     dependencies:
         @MultimediaLibraries-Main:Faad2>=2.10.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Faad2>=2.10.1
 
     name: Flac
     description: Enable flac support
     dependencies:
+        @MultimediaLibraries-Main:Flac>=1.4.3
+    buildDependencies:
         @MultimediaLibraries-Main:Flac>=1.4.3
 
     name: Libaom
     description: Enable libaom support
     dependencies:
         @MultimediaLibraries-Main:Libaom>=3.6.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Libaom>=3.6.1
 
     name: Libass
     description: Enable libass support
     dependencies:
+        @MultimediaLibraries-Main:Libass>=0.17.1
+    buildDependencies:
         @MultimediaLibraries-Main:Libass>=0.17.1
 
     name: Libmpeg2
     description: Enable libmpeg2 support
     dependencies:
         @MultimediaLibraries-Main:Libmpeg2>=0.5.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Libmpeg2>=0.5.1
 
     name: Libpng
     description: Enable libpng support
     dependencies:
+        @GraphicsLibraries-Main:Libpng>=1.6.40
+    buildDependencies:
         @GraphicsLibraries-Main:Libpng>=1.6.40
 
     name: Libtheora
     description: Enable libtheora support
     dependencies:
         @MultimediaLibraries-Main:Libtheora>=1.1.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Libtheora>=1.1.1
 
     name: Libva
     description: Enable libva support
     dependencies:
+        @MultimediaLibraries-Main:Libva>=2.19.0
+    buildDependencies:
         @MultimediaLibraries-Main:Libva>=2.19.0
 
     name: Libvorbis
     description: Enable libvorbis support
     dependencies:
         @MultimediaLibraries-Main:Libvorbis>=1.3.7
+    buildDependencies:
+        @MultimediaLibraries-Main:Libvorbis>=1.3.7
 
     name: Opus
     description: Enable opus support
     dependencies:
+        @MultimediaLibraries-Main:Opus>=1.3.1
+    buildDependencies:
         @MultimediaLibraries-Main:Opus>=1.3.1
 
     name: Speex
     description: Enable speex support
     dependencies:
         @MultimediaLibraries-Main:Speex>=1.2.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Speex>=1.2.1
 
     name: Libvpx
     description: Enable libvpx support
     dependencies:
+        @MultimediaLibraries-Main:Libvpx>=1.13.0
+    buildDependencies:
         @MultimediaLibraries-Main:Libvpx>=1.13.0
 
     name: X264
     description: Enable x264 support
     dependencies:
         @MultimediaLibraries-Main:X264>=20230215
+    buildDependencies:
+        @MultimediaLibraries-Main:X264>=20230215
 
     name: Aalib
     description: Enable aalib support
     dependencies:
+        @MultimediaLibraries-Main:Aalib>=1.4.0-rc.5
+    buildDependencies:
         @MultimediaLibraries-Main:Aalib>=1.4.0-rc.5
 
     name: Fontconfig
     description: Enable fontconfig support
     dependencies:
         @GraphicsLibraries-Main:Fontconfig>=2.14.2
+    buildDependencies:
+        @GraphicsLibraries-Main:Fontconfig>=2.14.2
 
     name: FreeType
     description: Enable freetype support
     dependencies:
+        @GraphicsLibraries-Main:FreeType>=2.13.1
+    buildDependencies:
         @GraphicsLibraries-Main:FreeType>=2.13.1
 
     name: Fribidi
     description: Enable fribidi support
     dependencies:
         @GraphicsLibraries-Main:Fribidi>=1.0.13
+    buildDependencies:
+        @GraphicsLibraries-Main:Fribidi>=1.0.13
 
     name: Librsvg
     description: Enable librsvg support
     dependencies:
+        @GraphicsLibraries-Main:Librsvg>=2.56.3
+    buildDependencies:
         @GraphicsLibraries-Main:Librsvg>=2.56.3
 
     name: Libvdpau
     description: Enable libvdpau support
     dependencies:
         @GraphicsLibraries-Main:Libvdpau>=1.5.0
+    buildDependencies:
+        @GraphicsLibraries-Main:Libvdpau>=1.5.0
 
     name: Sdl12-Compat
     description: Enable sdl12-compat support
     dependencies:
+        @MultimediaLibraries-Main:Sdl12-Compat>=1.2.64
+    buildDependencies:
         @MultimediaLibraries-Main:Sdl12-Compat>=1.2.64
 
     name: Pulseaudio
     description: Enable pulseaudio support
     dependencies:
         @MultimediaSoftwares-Main:Pulseaudio>=16.1
+    buildDependencies:
+        @MultimediaSoftwares-Main:Pulseaudio>=16.1
 
     name: Libsamplerate
     description: Enable libsamplerate support
     dependencies:
+        @MultimediaLibraries-Main:Libsamplerate>=0.2.2
+    buildDependencies:
         @MultimediaLibraries-Main:Libsamplerate>=0.2.2
 
     name: Qt
@@ -227,35 +318,50 @@ OPTIONS
     dependencies:
         @QtLibraries-Main:Qtsvg[5]>=5.0.0
         @QtLibraries-Main:Qtx11extras>=5.0.0 ~ <6.0.0
+    buildDependencies:
+        @QtLibraries-Main:Qtsvg[5]>=5.0.0
+        @QtLibraries-Main:Qtx11extras>=5.0.0 ~ <6.0.0
 
     name: Avahi
     description: Enable avahi support
     dependencies:
+        @NetworkingSoftwares-Main:Avahi>=0.8.0
+    buildDependencies:
         @NetworkingSoftwares-Main:Avahi>=0.8.0
 
     name: Gnutls
     description: Enable gnutls support
     dependencies:
         @SecurityLibraries-Main:Gnutls>=3.8.1
+    buildDependencies:
+        @SecurityLibraries-Main:Gnutls>=3.8.1
 
     name: Libnotify
     description: Enable libnotify support
     dependencies:
+        @GraphicsLibraries-Main:Libnotify>=0.8.2
+    buildDependencies:
         @GraphicsLibraries-Main:Libnotify>=0.8.2
 
     name: Libxml2
     description: Enable libxml2 support
     dependencies:
         @BaseLibraries-Main:Libxml2>=2.10.4
+    buildDependencies:
+        @BaseLibraries-Main:Libxml2>=2.10.4
 
     name: Taglib
     description: Enable taglib support
     dependencies:
         @MultimediaLibraries-Main:Taglib>=1.13.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Taglib>=1.13.1
 
     name: Xdg-Utils
     description: Enable xdg-utils support
     dependencies:
+        @Utilities-Main:Xdg-Utils>=1.1.3
+    buildDependencies:
         @Utilities-Main:Xdg-Utils>=1.1.3
 ALLOWEDLOCALTOOLS
     name: Configure

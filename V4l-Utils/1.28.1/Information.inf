@@ -9,8 +9,13 @@ DESCRIPTION
 WEBSITE
     https://github.com/gjasny/v4l-utils
 DEPENDENCIES
+    @ProgrammingLanguages-Main:Llvm>=16.0.5
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @ProgrammingLanguages-Main:Llvm>=16.0.5
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 KERNELDEPENDENCIES
     CONFIG_MEDIA_SUPPORT
     CONFIG_MEDIA_CAMERA_SUPPORT
@@ -26,18 +31,26 @@ OPTIONS
     description: Enable alsa-lib support
     dependencies:
         @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
+    buildDependencies:
+        @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
 
     name: Glu
     description: Enable glu support
     dependencies:
+        @GraphicsLibraries-Main:Glu>=9.0.3
+    buildDependencies:
         @GraphicsLibraries-Main:Glu>=9.0.3
 
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
     dependencies:
         @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
+    buildDependencies:
+        @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
 
     name: Qtbase
     description: Enable qtbase support
     dependencies:
+        @QtLibraries-Main:Qtbase[5]>=5.0.0
+    buildDependencies:
         @QtLibraries-Main:Qtbase[5]>=5.0.0

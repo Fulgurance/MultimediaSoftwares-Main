@@ -9,5 +9,12 @@ DESCRIPTION
 WEBSITE
     https://www.audacityteam.org/
 DEPENDENCIES
+    @ProgrammingLanguages-Main:Python>=3.11.4(Sqlite)
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingLanguages-Main:Python>=3.11.4(Sqlite)
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

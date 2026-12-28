@@ -9,16 +9,25 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/PulseAudio/
 DEPENDENCIES
-    @ProgrammingTools-Main:Meson>=1.6.0
     @MultimediaLibraries-Main:Libsndfile>=1.2.2
     @ProgrammingTools-Main:Check>=0.15.2
     @PerlLibraries-Main:Xml-Parser>=2.46.0
     @SystemUsers-Main:Pulse>=0.1.0
+BUILDDEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
+    @MultimediaLibraries-Main:Libsndfile>=1.2.2
+    @ProgrammingTools-Main:Check>=0.15.2
+    @PerlLibraries-Main:Xml-Parser>=2.46.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Alsa-Lib
     description: Enable alsa-lib support
     active: true
     dependencies:
+        @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
+    buildDependencies:
         @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
 
     name: Dbus
@@ -26,26 +35,40 @@ OPTIONS
     active: true
     dependencies:
         @Utilities-Main:Dbus>=1.14.8
+    buildDependencies:
+        @Utilities-Main:Dbus>=1.14.8
 
     name: Elogind
     description: Enable elogind support
     active: true
     dependencies:
         @Utilities-Main:Elogind>=252.9.0
+    buildDependencies:
+        @Utilities-Main:Elogind>=252.9.0
 
     name: Glib
     description: Enable glib support
     dependencies:
+        @BaseLibraries-Main:Glib>=2.76.4
+    buildDependencies:
         @BaseLibraries-Main:Glib>=2.76.4
 
     name: Speex
     description: Enable speex support
     dependencies:
         @MultimediaLibraries-Main:Speex>=1.2.1
+    buildDependencies:
+        @MultimediaLibraries-Main:Speex>=1.2.1
 
     name: X11
     description: Build the X11 audio integration modules
     dependencies:
+        @XorgBase-Main:LibX11>=1.8.6
+        @XorgBase-Main:Libxcb>=1.16
+        @XorgBase-Main:LibIce>=1.1.1
+        @GraphicsLibraries-Main:LibSm>=1.2.4
+        @XorgBase-Main:LibXtst>=1.2.4
+    buildDependencies:
         @XorgBase-Main:LibX11>=1.8.6
         @XorgBase-Main:Libxcb>=1.16
         @XorgBase-Main:LibIce>=1.1.1
