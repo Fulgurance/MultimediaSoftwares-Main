@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -19,7 +14,7 @@ class Target < ISM::Software
                                     -DENABLE_AJA=OFF                \
                                     -DENABLE_WEBRTC=OFF             \
                                     -DENABLE_VLC=OFF                \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

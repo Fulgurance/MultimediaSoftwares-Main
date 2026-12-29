@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -48,7 +43,7 @@ class Target < ISM::Software
                                     -Daudacity_use_twolame=off              \
                                     -Daudacity_use_vamp=off                 \
                                     -Daudacity_use_wavpack=off              \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

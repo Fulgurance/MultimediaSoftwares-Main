@@ -12,23 +12,15 @@ DEPENDENCIES
     @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
 BUILDDEPENDENCIES
     @MultimediaLibraries-Main:Alsa-Lib>=1.2.9
-
     @ProgrammingTools-Main:Autoconf
-
     @ProgrammingTools-Main:Automake
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SOUND
-
     CONFIG_SND
 OPTIONS
     name: Openrc
@@ -54,3 +46,6 @@ SERVICES
     option: Openrc
     definitions:
         Openrc: Work/Alsasound-Init.d
+ADDITIONALSOURCES
+    file: Alsasound-Init.d
+    option: Openrc

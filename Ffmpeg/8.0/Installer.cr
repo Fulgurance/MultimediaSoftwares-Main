@@ -29,13 +29,13 @@ class Target < ISM::Software
                                  --enable-openssl                                        \
                                  #{option(name: "Nasm") || option(name: "Yasm") ? "--enable-asm" : "--disable-asm"}  \
                                  --disable-doc",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
 
         compileCSource(source: "tools/qt-faststart.c", output: "tools/qt-faststart", type: :build)
     end
@@ -44,11 +44,11 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}usr/bin")
 
-        copyFile(   path: "#{buildPath}tools/qt-faststart",
+        copyFile(   path: "#{inSourceBuildPath}/tools/qt-faststart",
                     targetPath: "#{stagedPath}usr/bin/qt-faststart")
     end
 

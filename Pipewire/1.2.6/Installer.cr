@@ -9,11 +9,6 @@ class Target < ISM::Software
         FixesDisabled = " -Dx11-xfixes=disabled"
     end
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -31,7 +26,7 @@ class Target < ISM::Software
 
         runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                  \
                                     --reconfigure                           \
-                                    #{@buildDirectoryNames["MainBuild"]}    \
+                                    #{buildPath}    \
                                     --prefix=/usr                           \
                                     #{platformOptions}                      \
                                     --buildtype=release                     \

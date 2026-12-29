@@ -13,14 +13,14 @@ class Target < ISM::Software
                                  #{option(name: "Alsa-Lib") ? "--enable-alsa" : "--disable-alsa"}  \
                                  #{option(name: "Qt") ? "--enable-qt" : "--disable-qt"}  \
                                  #{option(name: "Ffmpeg") ? "--enable-avcodec" : "--disable-avcodec"}",
-                     path: buildPath,
+                     path: inSourceBuildPath,
                      environment: {"BUILDCC" => "gcc"})
     end
 
     def build
         super
 
-        runMakeCommand( path: buildPath,
+        runMakeCommand( path: inSourceBuildPath,
                     environment: {"BUILDCC" => "gcc"})
     end
 
@@ -28,7 +28,7 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:      "DESTDIR=#{stagedPath} install",
-                    path:           buildPath,
+                    path:           inSourceBuildPath,
                     environment:    {"BUILDCC" => "gcc"})
 
         if !option(name: "Qt")
