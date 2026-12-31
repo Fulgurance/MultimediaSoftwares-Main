@@ -49,3 +49,5 @@ SERVICES
 ADDITIONALSOURCES
     file: Alsasound-Init.d
     option: Openrc
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

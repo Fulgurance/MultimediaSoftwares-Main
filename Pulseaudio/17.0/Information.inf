@@ -74,3 +74,5 @@ OPTIONS
         @XorgBase-Main:LibIce>=1.1.1
         @GraphicsLibraries-Main:LibSm>=1.2.4
         @XorgBase-Main:LibXtst>=1.2.4
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

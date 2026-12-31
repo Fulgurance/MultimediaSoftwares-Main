@@ -154,3 +154,5 @@ OPTIONS
         @XorgBase-Main:LibXfixes>=6.0.1
     buildDependencies:
         @XorgBase-Main:LibXfixes>=6.0.1
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

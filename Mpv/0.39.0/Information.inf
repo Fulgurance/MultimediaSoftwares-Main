@@ -64,3 +64,5 @@ OPTIONS
         @MultimediaSoftwares-Main:Pipewire>=1.2.6
     buildDependencies:
         @MultimediaSoftwares-Main:Pipewire>=1.2.6
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
